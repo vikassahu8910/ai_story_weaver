@@ -1,0 +1,5 @@
+{
+  "name": "AI Story Weaver",
+  "description": "An AI-powered story generator that weaves captivating tales from your ideas. Simply provide a topic, choose a genre, and let Gemini craft a unique story for you.",
+  "requestFramePermissions": []
+}
